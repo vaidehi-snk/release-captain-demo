@@ -1,0 +1,10 @@
+name: Run Tests
+
+on: [pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run a test that fails on purpose
+        run: exit 1
